@@ -1,0 +1,160 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            overflow: hidden;
+            background: #000;
+            font-family: 'Courier New', monospace;
+        }
+
+        canvas {
+            display: block;
+            background: #000;
+        }
+
+        .center-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+            text-align: center;
+            font-weight: bold;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        .center-content.show {
+            opacity: 1;
+        }
+
+        .number {
+            font-size: 300px;
+            text-shadow: 0 0 40px currentColor;
+        }
+
+        .cake {
+            font-size: 200px;
+            filter: drop-shadow(0 0 30px rgba(138, 43, 226, 0.9));
+        }
+
+        .date {
+            font-size: 100px;
+            letter-spacing: 10px;
+            text-shadow: 0 0 30px currentColor;
+        }
+
+        .message {
+            font-size: 100px;
+            letter-spacing: 15px;
+            text-shadow: 0 0 30px currentColor;
+        }
+
+        @keyframes glow {
+            0%, 100% { filter: brightness(1); }
+            50% { filter: brightness(1.3); }
+        }
+
+
+/* Tablet styles (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .number {
+        font-size: 200px;
+        text-shadow: 0 0 30px currentColor;
+    }
+
+    .cake {
+        font-size: 150px;
+        filter: drop-shadow(0 0 25px rgba(138, 43, 226, 0.9));
+    }
+
+    .date {
+        font-size: 70px;
+        letter-spacing: 8px;
+        text-shadow: 0 0 25px currentColor;
+    }
+
+    .message {
+        font-size: 70px;
+        letter-spacing: 10px;
+        text-shadow: 0 0 25px currentColor;
+    }
+}
+
+/* Mobile landscape (481px - 767px) */
+@media screen and (max-width: 767px) {
+    .center-content {
+        width: 95%;
+    }
+
+    .number {
+        font-size: 120px;
+        text-shadow: 0 0 20px currentColor;
+    }
+
+    .cake {
+        font-size: 100px;
+        filter: drop-shadow(0 0 20px rgba(138, 43, 226, 0.9));
+    }
+
+    .date {
+        font-size: 45px;
+        letter-spacing: 5px;
+        text-shadow: 0 0 20px currentColor;
+    }
+
+    .message {
+        font-size: 45px;
+        letter-spacing: 8px;
+        text-shadow: 0 0 20px currentColor;
+    }
+}
+
+/* Mobile portrait (320px - 480px) */
+@media screen and (max-width: 480px) {
+    .number {
+        font-size: 80px;
+        text-shadow: 0 0 15px currentColor;
+    }
+
+    .cake {
+        font-size: 70px;
+        filter: drop-shadow(0 0 15px rgba(138, 43, 226, 0.9));
+    }
+
+    .date {
+        font-size: 30px;
+        letter-spacing: 3px;
+        text-shadow: 0 0 15px currentColor;
+    }
+
+    .message {
+        font-size: 30px;
+        letter-spacing: 5px;
+        text-shadow: 0 0 15px currentColor;
+    }
+}
+
+/* Very small mobile screens */
+@media screen and (max-width: 360px) {
+    .number {
+        font-size: 60px;
+    }
+
+    .cake {
+        font-size: 50px;
+    }
+
+    .date {
+        font-size: 24px;
+        letter-spacing: 2px;
+    }
+
+    .message {
+        font-size: 24px;
+        letter-spacing: 3px;
+    }
+}
