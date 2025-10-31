@@ -52,6 +52,11 @@
             letter-spacing: 15px;
             text-shadow: 0 0 30px currentColor;
         }
+        .year{
+           font-size: 100px;
+           letter-spacing: 19px;
+           text-shadow: 0 0 30px currentColor; 
+        }
 
         @keyframes glow {
             0%, 100% { filter: brightness(1); }
@@ -80,6 +85,11 @@
     .message {
         font-size: 70px;
         letter-spacing: 10px;
+        text-shadow: 0 0 25px currentColor;
+    }
+    .year {
+        font-size: 70px;
+        letter-spacing: 13px;
         text-shadow: 0 0 25px currentColor;
     }
 }
@@ -111,6 +121,11 @@
         letter-spacing: 8px;
         text-shadow: 0 0 20px currentColor;
     }
+    .year {
+        font-size: 45px;
+        letter-spacing: 11px;
+        text-shadow: 0 0 20px currentColor;
+    }
 }
 
 /* Mobile portrait (320px - 480px) */
@@ -136,6 +151,11 @@
         letter-spacing: 5px;
         text-shadow: 0 0 15px currentColor;
     }
+    .year {
+         font-size: 30px;
+        letter-spacing: 6px;
+        text-shadow: 0 0 15px currentColor;
+    }
 }
 
 /* Very small mobile screens */
@@ -156,5 +176,9 @@
     .message {
         font-size: 24px;
         letter-spacing: 3px;
+    }
+    .year {
+        font-size: 24px;
+        letter-spacing: 4px;
     }
 }

@@ -21,9 +21,11 @@ const canvas = document.getElementById('matrixCanvas');
             { duration: 3000, type: 'number', text: '3', color: '#ff0090d7' },
             { duration: 1000, type: 'number', text: '2', color: '#00ffff' },
             { duration: 1000, type: 'number', text: '1', color: '#ff003cff' },
-            { duration: 3000, type: 'cake', text: '🎂', color: '#9370db' },
+            { duration: 4000, type: 'message', text: 'HAPPY BIRTHDAY <br> TO ME', color: '#00eaffff' },
             { duration: 3000, type: 'date', text: '16.11.2005 <br> ❤️ <br> 16.11.2025', color: 'linear-gradient(to right, #ff1493, #f047ffff, #3700ffff)' },
-            { duration: 5000, type: 'message', text: 'HAPPY BIRTHDAY <br> TO ME', color: '#00eaffff' }
+            { duration: 3000, type: 'year', text:'20 years', color: 'blue'},
+            { duration: 3000, type: 'cake', text: '🎂', color: '#9370db' }
+            
         ];
 
         let currentStage = 0;
@@ -60,6 +62,8 @@ const canvas = document.getElementById('matrixCanvas');
                     centerContent.innerHTML = `<div class="date" style="background: ${stage.color}; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">${stage.text}</div>`;
                 } else if (stage.type === 'message') {
                     centerContent.innerHTML = `<div class="message" style="color: ${stage.color}">${stage.text}</div>`;
+                }else if(stage.type === 'year'){
+                    centerContent.innerHTML =`<div class="year" style="color:${stage.color}">${stage.text}</div>`;
                 }
 
                 centerContent.classList.add('show');
